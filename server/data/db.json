@@ -1,0 +1,77 @@
+{
+  "users": [
+    {
+      "id": "FMYvxAqsWBAU8UxdiYhfT",
+      "name": "akhil parihar",
+      "email": "akhilparihar607@gmail.com",
+      "passwordHash": "$2a$10$J/GPbx2vGHPhiqS6ZWLD9ezjIm.JuZJAMnovEyaw/IiK.onufCqzi",
+      "role": "candidate",
+      "createdAt": "2026-05-27T03:07:42.732Z"
+    },
+    {
+      "id": "DWx3n0iiCMCnAChYOFV4f",
+      "name": "ram parihar",
+      "email": "wolfap4614@gmail.com",
+      "passwordHash": "$2a$10$6zUrIHIMcT8V1R5hcRv/LOgXp83ltZGdoi5dE4Jt01jAVh7JG5xXO",
+      "role": "recruiter",
+      "createdAt": "2026-05-27T03:12:53.515Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job_1",
+      "title": "Frontend Developer Intern",
+      "company": "NovaTech Labs",
+      "location": "Remote",
+      "type": "Internship",
+      "salary": "₹8k - ₹15k/month",
+      "skills": [
+        "React",
+        "JavaScript",
+        "Tailwind"
+      ],
+      "description": "Build responsive UI components, integrate APIs, and improve user experience across web dashboards.",
+      "recruiterId": "seed",
+      "createdAt": "2026-05-26T00:00:00.000Z"
+    },
+    {
+      "id": "job_2",
+      "title": "MERN Stack Developer Trainee",
+      "company": "CodeCraft Solutions",
+      "location": "Bengaluru",
+      "type": "Full Time",
+      "salary": "₹3 LPA - ₹5 LPA",
+      "skills": [
+        "MongoDB",
+        "Express",
+        "React",
+        "Node"
+      ],
+      "description": "Work on full-stack features including authentication, CRUD APIs, dashboards, and deployment workflows.",
+      "recruiterId": "seed",
+      "createdAt": "2026-05-26T00:00:00.000Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "SC4RjJ53b0ztZXINkH3Nr",
+      "jobId": "job_1",
+      "candidateId": "FMYvxAqsWBAU8UxdiYhfT",
+      "candidateName": "akhil parihar",
+      "resumeLink": "",
+      "coverNote": "",
+      "status": "Applied",
+      "createdAt": "2026-05-27T03:08:29.162Z"
+    },
+    {
+      "id": "smNyaSPiXrL3ZQlxmg653",
+      "jobId": "job_2",
+      "candidateId": "FMYvxAqsWBAU8UxdiYhfT",
+      "candidateName": "akhil parihar",
+      "resumeLink": "",
+      "coverNote": "",
+      "status": "Applied",
+      "createdAt": "2026-05-27T03:08:33.754Z"
+    }
+  ]
+}
